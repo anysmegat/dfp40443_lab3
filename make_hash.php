@@ -1,3 +1,7 @@
 <?php
-echo password_hash('PASSWORD_SENDIRI', PASSWORD_BCRYPT);
+$password = 'PASSWORD_SENDIRI';
+
+$hashedPassword = password_hash($password, PASSWORD_BCRYPT);
+
+echo $hashedPassword;
 ?>
