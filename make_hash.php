@@ -1,7 +1,7 @@
 <?php
-$password = 'PASSWORD_SENDIRI';
+$myPassword = 'Admin@123';
 
-$hashedPassword = password_hash($password, PASSWORD_BCRYPT);
+$result = password_hash($myPassword, PASSWORD_BCRYPT);
 
-echo $hashedPassword;
+print($result);
 ?>
