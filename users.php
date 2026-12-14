@@ -1,11 +1,7 @@
 <?php
-
-$users = [
-    [
-        'email' => 'admin@gmail.com',
-        'name' => 'Admin',
-        'password' => '$2y$10$GOVHNeLYCfxko4ugGLCqSO0omeewE65fTpaSBEP8lWfKlCoKtof5e'
-    ]
+return [
+    'ali@example.com' => [
+        'name' => 'Wan Nur Anis',
+        'hash' => '$2y$10$Nplr9QYJhd.12lMTueVeXevz6.EM2cOpoErR4k12nJJbetF4YZ7gW',
+    ],
 ];
-
-?>
