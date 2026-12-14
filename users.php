@@ -4,7 +4,7 @@ $users = [
     [
         'email' => 'admin@gmail.com',
         'name' => 'Admin',
-        'password' => 'MASUKKAN_HASH_DI_SINI'
+        'password' => '$2y$10$GOVHNeLYCfxko4ugGLCqSO0omeewE65fTpaSBEP8lWfKlCoKtof5e'
     ]
 ];
 
